@@ -25,5 +25,3 @@ Descargar o clonar el repositorio. En NetBeans, elegir File > Open Project y sel
 ## Criterios de implementación
 
 En el ejercicio 7, cero no se cuenta como positivo ni termina el ciclo. La división del ejercicio 2 devuelve un valor real y controla divisor cero. En la clasificación se utilizan intervalos continuos dentro de 0 a 10.
-
-Las carpetas de pseudocódigo anteriores se conservan como material de práctica adicional; no forman parte de la entrega oficial en Java.
