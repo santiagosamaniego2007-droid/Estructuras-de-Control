@@ -1,27 +1,28 @@
-# Traducción a Java - Estructuras de control
+# Traducción a Java — Estructuras de Control
 
 Técnicas de Programación · Nivelación de TI · UTMACH
 
-## Entrega oficial en Java
+Ejercicios correspondientes al formato de entrega. Cada carpeta numerada contiene un proyecto Java Maven independiente con el código de la clase Ejercicios, tal como aparece en el documento.
 
-11 ejercicios según el PDF del docente, disponibles en la carpeta [Java](Java/).
+## Ejercicios
 
-1. [Datos personales](Java/src/main/java/ejercicios/Ejercicio01.java)
-2. [Operaciones aritméticas](Java/src/main/java/ejercicios/Ejercicio02.java)
-3. [Mayor de edad](Java/src/main/java/ejercicios/Ejercicio03.java)
-4. [Aprobado o reprobado](Java/src/main/java/ejercicios/Ejercicio04.java)
-5. [Clasificación de calificación](Java/src/main/java/ejercicios/Ejercicio05.java)
-6. [Días de la semana](Java/src/main/java/ejercicios/Ejercicio06.java)
-7. [Números positivos](Java/src/main/java/ejercicios/Ejercicio07.java)
-8. [Contraseña](Java/src/main/java/ejercicios/Ejercicio08.java)
-9. [Tabla de multiplicar](Java/src/main/java/ejercicios/Ejercicio09.java)
-10. [Suma y promedio](Java/src/main/java/ejercicios/Ejercicio10.java)
-11. [Mayor y menor](Java/src/main/java/ejercicios/Ejercicio11.java)
+1. [Ejercicio 01 — Datos personales](Ejercicio-01/) · [Código Java](Ejercicio-01/src/main/java/ejercicios/Ejercicios.java)
+2. [Ejercicio 02 — Operaciones aritméticas](Ejercicio-02/) · [Código Java](Ejercicio-02/src/main/java/ejercicios/Ejercicios.java)
+3. [Ejercicio 03 — Mayor de edad](Ejercicio-03/) · [Código Java](Ejercicio-03/src/main/java/ejercicios/Ejercicios.java)
+4. [Ejercicio 04 — Aprobado o reprobado](Ejercicio-04/) · [Código Java](Ejercicio-04/src/main/java/ejercicios/Ejercicios.java)
+5. [Ejercicio 05 — Clasificación de calificaciones](Ejercicio-05/) · [Código Java](Ejercicio-05/src/main/java/ejercicios/Ejercicios.java)
+6. [Ejercicio 06 — Días de la semana](Ejercicio-06/) · [Código Java](Ejercicio-06/src/main/java/ejercicios/Ejercicios.java)
+7. [Ejercicio 07 — Números positivos](Ejercicio-07/) · [Código Java](Ejercicio-07/src/main/java/ejercicios/Ejercicios.java)
+8. [Ejercicio 08 — Validación de contraseña](Ejercicio-08/) · [Código Java](Ejercicio-08/src/main/java/ejercicios/Ejercicios.java)
+9. [Ejercicio 09 — Tabla de multiplicar](Ejercicio-09/) · [Código Java](Ejercicio-09/src/main/java/ejercicios/Ejercicios.java)
+10. [Ejercicio 10 — Suma y promedio](Ejercicio-10/) · [Código Java](Ejercicio-10/src/main/java/ejercicios/Ejercicios.java)
+11. [Ejercicio 11 — Mayor y menor](Ejercicio-11/) · [Código Java](Ejercicio-11/src/main/java/ejercicios/Ejercicios.java)
 
-## Abrir en Apache NetBeans
+## Ejecución en Apache NetBeans
 
-Descargar o clonar el repositorio. En NetBeans, elegir File > Open Project y seleccionar la carpeta Java (proyecto Maven, JDK 17 o superior). En Source Packages > ejercicios, seleccionar cada clase y usar Run File (Shift+F6). Todos los ejercicios usan Scanner y un método main independiente.
+1. Descargar el repositorio (Code > Download ZIP) y descomprimirlo.
+2. En NetBeans, seleccionar File > Open Project y abrir la carpeta Ejercicio-XX correspondiente (JDK 17 o superior).
+3. En Source Packages > ejercicios, abrir Ejercicios.java y ejecutar Run File (Shift+F6).
+4. Ingresar los datos solicitados en la consola.
 
-## Criterios de implementación
-
-En el ejercicio 7, cero no se cuenta como positivo ni termina el ciclo. La división del ejercicio 2 devuelve un valor real y controla divisor cero. En la clasificación se utilizan intervalos continuos dentro de 0 a 10.
+Cada ejercicio tiene su propio proyecto para evitar conflictos entre clases del mismo nombre. No se deben compilar todos juntos en un único paquete.
